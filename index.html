@@ -4,20 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Продвижение игрового центра и детских кружков — Анна Павлова</title>
-  <meta name="description" content="Системное продвижение игровых центров и детских кружков: упаковка сообщества, чат-бот, таргет на пробное занятие, лид-форма. Примеры реальных рекламных кампаний." />
-  <meta name="keywords" content="продвижение игрового центра, реклама детских кружков, таргет ВКонтакте, чат-бот, лид-форма, Яндекс Директ, веб-аналитика, примеры рекламы" />
+  <meta name="description" content="Системное продвижение игровых центров и детских кружков: упаковка сообщества, чат-бот, таргет на пробное занятие, лид-форма. Бонус до 30 000 ₽ от VK Рекламы для новых рекламодателей по промокоду ПЯТНИЦА." />
+  <meta name="keywords" content="продвижение игрового центра, реклама детских кружков, таргет ВКонтакте, чат-бот, лид-форма, Яндекс Директ, веб-аналитика, примеры рекламы, VK Реклама бонус, промокод ПЯТНИЦА" />
   <meta name="author" content="Анна Павлова" />
-  <link rel="canonical" href="https://paf-pavlova.github.io/play/" />
+  <link rel="canonical" href="https://paf-pavlova.github.io/children/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Продвижение игрового центра и детских кружков" />
-  <meta property="og:description" content="Воронка: сообщество → чат-бот → таргет на пробное занятие → запись. Примеры рекламных кампаний." />
-  <meta property="og:url" content="https://paf-pavlova.github.io/play/" />
+  <meta property="og:title" content="Продвижение игрового центра и детских кружков — Анна Павлова" />
+  <meta property="og:description" content="Воронка: сообщество → чат-бот → таргет на пробное занятие → запись. Бонус до 30 000 ₽ от VK Рекламы по промокоду ПЯТНИЦА." />
+  <meta property="og:url" content="https://paf-pavlova.github.io/children/" />
   <meta property="og:locale" content="ru_RU" />
-  <meta property="og:image" content="https://paf-pavlova.github.io/play/og-cover.jpg" />
+  <meta property="og:image" content="https://paf-pavlova.github.io/children/og-cover.jpg" />
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234a2e6e'/><text x='50' y='68' font-size='56' font-family='Arial' fill='%23f9d56e' text-anchor='middle'>A</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234a2e6e'/><text x='50' y='68' font-size='56' font-family='Arial' fill='%23f9d56e' text-anchor='middle'>А</text></svg>" />
 
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -120,6 +120,38 @@
     .benefit-num { font-size: 0.78rem; font-weight: 700; letter-spacing:0.12em; color: var(--accent); margin-bottom: 14px; }
     .benefit h3 { margin-bottom: 10px; }
     .benefit p { font-size: 0.95rem; }
+
+    /* ===== VK BONUS ===== */
+    .bonus-card {
+      background: linear-gradient(135deg, #fce9db 0%, #fff 55%, var(--brand-soft) 100%);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .bonus-card .tag-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+    .bonus-card .tag {
+      font-size: 0.82rem; font-weight: 600; padding: 8px 16px; border-radius: 100px;
+    }
+    .bonus-card .tag-brand { background: var(--brand); color: #fff; }
+    .bonus-card .tag-accent { background: var(--accent); color: #fff; }
+    .bonus-card .tag-outline { background: var(--surface); border: 1px solid var(--line); color: var(--ink-soft); }
+    .bonus-visual {
+      text-align: center; background: var(--surface); border-radius: var(--radius-lg);
+      padding: 32px 24px; border: 1px solid var(--line);
+    }
+    .bonus-amount { font-size: 3.5rem; font-weight: 800; color: var(--brand); line-height: 1; margin-bottom: 6px; }
+    .bonus-label { font-size: 1rem; font-weight: 600; color: var(--ink); margin-bottom: 16px; }
+    .bonus-divider { width: 48px; height: 4px; background: var(--accent); border-radius: 2px; margin: 0 auto 16px; }
+    .bonus-fine { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+
+    @media (max-width: 860px) {
+      .bonus-card { grid-template-columns: 1fr; padding: 28px; }
+    }
 
     .steps { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
     .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 28px; }
@@ -233,6 +265,7 @@
       </a>
       <nav class="nav-links" aria-label="Основная навигация">
         <a href="#benefits">Почему ВК</a>
+        <a href="#bonus">Бонус</a>
         <a href="#process">Этапы</a>
         <a href="#examples">Примеры</a>
         <a href="#pricing">Тарифы</a>
@@ -314,6 +347,44 @@
       </div>
     </section>
 
+    <!-- ================= VK BONUS ================= -->
+    <section id="bonus" style="padding-top: 0;">
+      <div class="container">
+        <div class="bonus-card">
+          <div>
+            <span class="eyebrow" style="color: var(--brand);">Бонус для старта</span>
+            <h2 style="margin-bottom: 12px;">До 30 000 ₽ бонусов от VK Рекламы для новых рекламодателей</h2>
+            <p style="font-size: 1.02rem; margin-bottom: 16px; color: var(--ink-soft);">
+              Если вы впервые запускаете рекламу в VK Рекламе, вы можете получить дополнительный бюджет на старт. Введите промокод <strong>ПЯТНИЦА</strong> в разделе «Баланс» <strong>до пополнения</strong>, затем пополните счёт от 5 000 ₽ (без НДС).
+            </p>
+            <div class="tag-row">
+              <span class="tag tag-brand">Промокод: ПЯТНИЦА</span>
+              <span class="tag tag-accent">Пополнение от 5 000 ₽</span>
+              <span class="tag tag-outline">Бонус до 30 000 ₽</span>
+            </div>
+            <p style="font-size: 0.88rem; color: var(--ink-soft); margin-bottom: 8px;">
+              <strong>Как работает начисление:</strong>
+            </p>
+            <ul style="font-size: 0.88rem; color: var(--ink-soft); padding-left: 20px; margin-bottom: 16px;">
+              <li>Пополнение 5 000 – 7 999 ₽ → бонус <strong>10%</strong> от суммы</li>
+              <li>Пополнение от 8 000 ₽ → бонус <strong>150%</strong> от суммы, но не более 30 000 ₽</li>
+            </ul>
+            <p class="bonus-fine">
+              * Бонусы действуют 60 дней с момента начисления. Не применяются для продвижения в канале MAX. Акция для резидентов РФ, ранее не запускавших кампании в VK Рекламе. Условия могут быть изменены организатором — проверяйте актуальную информацию в кабинете VK Рекламы.
+            </p>
+          </div>
+          <div class="bonus-visual">
+            <div class="bonus-amount">+30 000</div>
+            <div class="bonus-label">бонусных рублей</div>
+            <div class="bonus-divider"></div>
+            <p style="font-size: 0.88rem; color: var(--muted); margin: 0;">
+              Это ваш дополнительный бюджет на первые кампании. Бонусы начисляются на баланс и используются вместе с вашими средствами.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= PROCESS ================= -->
     <section id="process">
       <div class="container">
@@ -361,32 +432,19 @@
           <p>Скриншоты постов и объявлений для игровых центров и детских кружков — ВКонтакте и Яндекс.Директ.</p>
         </div>
 
-        <!-- ============================================================
-             ВСТАВЬТЕ СВОИ СКРИНШОТЫ ЗДЕСЬ — замените ТОЛЬКО имя файла
-             в каждом src="..." ниже. Остальное менять не нужно.
-             Файлы кладите в папку img/ рядом с index.html
-             ============================================================ -->
-
         <!-- Группа 1: Посты ВКонтакте -->
         <div class="examples-group">
           <div class="group-title">Посты и акции ВКонтакте</div>
           <div class="examples-grid">
-
-            <!-- Слот 1 -->
             <div class="shot">
               <img src="img/vk-1.png" alt="Пример поста ВКонтакте: акция месяца для игрового центра" loading="lazy">
             </div>
-
-            <!-- Слот 2 -->
             <div class="shot">
               <img src="img/vk-2.png" alt="Пример поста ВКонтакте: пробное занятие в детском кружке" loading="lazy">
             </div>
-
-            <!-- Слот 3 -->
             <div class="shot">
               <img src="img/vk-3.png" alt="Пример поста ВКонтакте: запись через лид-форму" loading="lazy">
             </div>
-
           </div>
           <p class="shot-caption" style="margin-top:16px;">
             <strong>Что показано:</strong> упаковка поста, акция в закрепе, кнопка действия и лид-форма записи.
@@ -397,31 +455,20 @@
         <div class="examples-group">
           <div class="group-title">Таргет ВКонтакте и Яндекс.Директ</div>
           <div class="examples-grid">
-
-            <!-- Слот 4 -->
             <div class="shot">
               <img src="img/target-1.png" alt="Пример таргетированного объявления ВКонтакте для детского центра" loading="lazy">
             </div>
-
-            <!-- Слот 5 -->
             <div class="shot">
               <img src="img/target-2.png" alt="Пример объявления Яндекс.Директ на поиске для кружка" loading="lazy">
             </div>
-
-            <!-- Слот 6 -->
             <div class="shot">
               <img src="img/target-3.png" alt="Пример баннера РСЯ для игрового центра" loading="lazy">
             </div>
-
           </div>
           <p class="shot-caption" style="margin-top:16px;">
             <strong>Что показано:</strong> креативы для таргета, тексты объявлений, сегменты аудиторий и ретаргетинг на посетителей.
           </p>
         </div>
-
-        <!-- ============================================================
-             КОНЕЦ БЛОКА СО СКРИНШОТАМИ
-             ============================================================ -->
 
         <p style="text-align:center;margin-top:44px;font-size:0.9rem;color:var(--muted);">
           Хотите увидеть кейсы в вашей нише? <a href="#contacts" style="color:var(--brand);font-weight:600;text-decoration:none;">Напишите</a> — пришлю подборку.
@@ -471,7 +518,7 @@
         </div>
 
         <p class="pricing-note">
-          Рекомендуемый минимальный рекламный бюджет для г. Иркутск — 40 000 ₽ + 22% НДС. Бюджет оплачивается отдельно и идёт напрямую в рекламный кабинет.
+          Рекомендуемый минимальный рекламный бюджет для г. Иркутск — 32 000 ₽ + 22% НДС. Бюджет оплачивается отдельно и идёт напрямую в рекламный кабинет. <strong>Не забудьте про бонус до 30 000 ₽ по промокоду ПЯТНИЦА для новых рекламодателей.</strong>
         </p>
       </div>
     </section>
@@ -576,7 +623,11 @@
           </details>
           <details class="faq-item">
             <summary>Какой бюджет нужен на таргетированную рекламу?</summary>
-            <p>Рекомендуемый минимальный рекламный бюджет для г. Иркутск — 32 000 ₽ + 22% НДС. Бюджет оплачивается отдельно и идёт напрямую в рекламный кабинет.</p>
+            <p>Рекомендуемый минимальный рекламный бюджет для г. Иркутск — 32 000 ₽ + 22% НДС. Бюджет оплачивается отдельно и идёт напрямую в рекламный кабинет. <strong>Новым рекламодателям VK Рекламы доступен бонус до 30 000 ₽ по промокоду ПЯТНИЦА.</strong></p>
+          </details>
+          <details class="faq-item">
+            <summary>Как получить бонус до 30 000 ₽ от VK Рекламы?</summary>
+            <p>Создайте кабинет в VK Рекламе, укажите ИНН в настройках, перейдите в раздел «Баланс» и введите промокод <strong>ПЯТНИЦА</strong>. Затем пополните счёт от 5 000 ₽ (без НДС). Бонус начислится автоматически. Важно: сначала активируйте промокод, потом пополняйте баланс. Бонусы действуют 60 дней и не применяются для продвижения в канале MAX.</p>
           </details>
           <details class="faq-item">
             <summary>Сколько стоит заявка в нише игровых центров и кружков?</summary>
