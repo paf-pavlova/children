@@ -167,11 +167,30 @@
     .examples-group { margin-bottom: 48px; }
     .examples-group:last-child { margin-bottom: 0; }
 
-    .shot { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); aspect-ratio: 4 / 3; overflow: hidden; box-shadow: var(--shadow-sm); transition: box-shadow .2s ease, transform .2s ease; }
+    /* Скриншоты: карточка подстраивается под натуральную высоту картинки */
+    .shot {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow .2s ease, transform .2s ease;
+    }
     .shot:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
-    .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
     .shot-caption { margin-top: 12px; font-size: 0.85rem; color: var(--ink-soft); text-align:center; }
     .shot-caption strong { color: var(--ink); }
+
+    /* Скриншоты: одна колонка на мобильных */
+    @media (max-width: 640px) {
+      .examples-grid { grid-template-columns: 1fr; }
+      .shot { width: 100%; }
+      .shot img { width: 100%; height: auto; }
+    }
 
     .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; align-items: stretch; }
     .plan { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); padding: 34px 30px; display: flex; flex-direction: column; position: relative; transition: transform .25s ease, box-shadow .25s ease; }
@@ -192,7 +211,7 @@
 
     .analytics-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); padding: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; box-shadow: var(--shadow-sm); }
     .analytics-card .text h2 { margin-bottom: 16px; }
-    .analytics-card .text p { margin-bottom: 24px; }
+    .analytics-card .text p { margin-bottom: 0; }
     .dash { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 24px; }
     .dash-row { display:flex; justify-content:space-between; align-items:center; padding: 10px 0; border-bottom: 1px solid var(--line); }
     .dash-row:last-child { border-bottom: none; }
@@ -429,30 +448,30 @@
         <div class="section-head">
           <span class="eyebrow">Портфолио</span>
           <h2>Примеры реальных рекламных кампаний</h2>
-          <p>Скриншоты постов и объявлений для игровых центров и детских кружков — ВКонтакте </p>
+          <p>Скриншоты постов и объявлений для игровых центров и детских кружков — ВКонтакте.</p>
         </div>
 
-        <!-- Группа 1: Посты ВКонтакте -->
         <div class="examples-group">
           <div class="group-title">Посты и лид-форма ВКонтакте</div>
           <div class="examples-grid">
             <div class="shot">
-              <img src="теннис2.png" alt="Пример поста ВКонтакте: ведет на лид-форму 
-                ВК" loading="lazy">
+              <img src="tenis2.png" alt="Пример поста ВКонтакте: ведёт на лид-форму ВК" loading="lazy">
             </div>
             <div class="shot">
-              <img src="теннис.png" alt="Пример лид-форма ВКонтакте" loading="lazy">
+              <img src="tenis.png" alt="Пример лид-формы ВКонтакте" loading="lazy">
             </div>
             <div class="shot">
-              <img src="кроль.png" alt="Пример поста ВКонтакте: ведет на лид-форму ВК" loading="lazy">
+              <img src="krol.png" alt="Пример поста ВКонтакте: ведёт на лид-форму ВК" loading="lazy">
             </div>
-             <div class="shot">
-              <img src="воркаут.png" alt="Пример лид-форма ВКонтакте" loading="lazy">
+            <div class="shot">
+              <img src="workaut.png" alt="Пример лид-формы ВКонтакте" loading="lazy">
             </div>
           </div>
           <p class="shot-caption" style="margin-top:16px;">
             <strong>Что показано:</strong> упаковка поста, акция в закрепе, кнопка действия и лид-форма записи.
-         
+          </p>
+        </div>
+      </div>
     </section>
 
     <!-- ================= PRICING ================= -->
@@ -510,7 +529,6 @@
             <span class="eyebrow">Аналитика</span>
             <h2>Понятные данные без перегруза</h2>
             <p>Вы видите ключевые метрики в одном окне: сколько потрачено, сколько заявок на пробное получено и какая стоимость привлечения.</p>
-            <a href="#contacts" class="btn btn-primary" style="font-size:0.92rem;padding:12px 26px;">Запросить пример отчёта</a>
           </div>
           <div class="dash" aria-label="Пример дашборда">
             <div class="dash-row"><span class="dash-label">Расход за месяц</span><span class="dash-value">98 400 ₽</span></div>
